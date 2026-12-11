@@ -1,0 +1,18 @@
+{
+  "name": "翻開覆蓋的陷阱卡[記帳小本本!!!]",
+  "short_name": "記帳小本本!!!",
+  "description": "串接 Google 試算表的個人與多人分帳記帳 PWA 小工具",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0b14",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
